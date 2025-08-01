@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mapa del Sitio - HugoFruit S.A.S.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/@popperjs/core@2"></script>
+  <script src="https://unpkg.com/tippy.js@6"></script>
+  <style>
+    body {
+      background: #f9fafb;
+    }
+    .card:hover {
+      transform: scale(1.02);
+      transition: transform 0.3s ease-in-out;
+    }
+    .logo-img {
+      max-height: 150px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body class="text-gray-800">
+  <header class="bg-green-900 text-white py-6 shadow-md text-center">
+    <img src="ArteFeriaHF3.jpeg" alt="Logo HugoFruit" class="logo-img mb-4">
+    <h1 class="text-4xl font-extrabold tracking-wide">Mapa del Sitio: HugoFruit S.A.S.</h1>
+  </header>
+
+  <main class="max-w-7xl mx-auto p-6 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+    <!-- CARD COMPONENT -->
+    <div class="card bg-white rounded-2xl shadow-xl p-6">
+      <h2 class="text-2xl font-bold text-green-700 mb-3">Inicio</h2>
+      <ul class="space-y-2">
+        <li><a href="/" class="text-green-800 font-medium hover:underline">Hero Banner</a></li>
+        <li>Nuestra Promesa</li>
+        <li>Fundadores</li>
+      </ul>
+    </div>
+
+    <div class="card bg-white rounded-2xl shadow-xl p-6">
+      <h2 class="text-2xl font-bold text-green-700 mb-3">Nosotros</h2>
+      <ul class="space-y-2">
+        <li><a href="/nosotros" class="text-green-800 font-medium hover:underline">Historia</a></li>
+        <li>Misión y Visión</li>
+      </ul>
+    </div>
+
+    <div class="card bg-white rounded-2xl shadow-xl p-6">
+      <h2 class="text-2xl font-bold text-green-700 mb-3">Banano de Exportación</h2>
+      <ul class="space-y-2 text-sm">
+        <li>Galería</li>
+        <li>Empaque</li>
+        <li>Logística</li>
+      </ul>
+    </div>
+
+    <div class="card bg-white rounded-2xl shadow-xl p-6">
+      <h2 class="text-2xl font-bold text-green-700 mb-3">Fresh Up <span class="text-sm font-light">(Sachets de Etileno)</span></h2>
+      <ul class="space-y-2 text-sm">
+        <li>Especificaciones</li>
+        <li>Galería</li>
+        <li>Certificación</li>
+      </ul>
+    </div>
+
+    <div class="card bg-white rounded-2xl shadow-xl p-6">
+      <h2 class="text-2xl font-bold text-green-700 mb-3">Humego <span class="text-sm font-light">(Sachets Absorbentes)</span></h2>
+      <ul class="space-y-2 text-sm">
+        <li>Características</li>
+        <li>Galería</li>
+        <li>Presentación</li>
+      </ul>
+    </div>
+
+    <div class="card bg-white rounded-2xl shadow-xl p-6">
+      <h2 class="text-2xl font-bold text-green-700 mb-3">H&M Logistic</h2>
+      <ul class="space-y-2 text-sm">
+        <li><a href="/hm-logistic" class="text-green-800 font-medium hover:underline">Transporte de Carga Pesada</a></li>
+        <li>Flota Propia y Rastreo Satelital</li>
+        <li>Cobertura Nacional e Internacional</li>
+        <li>Alianzas Logísticas Estratégicas</li>
+      </ul>
+    </div>
+
+    <div class="card bg-white rounded-2xl shadow-xl p-6">
+      <h2 class="text-2xl font-bold text-green-700 mb-3">Contacto</h2>
+      <ul class="space-y-2">
+        <li><a href="/contacto" class="text-green-800 font-medium hover:underline">Formulario</a></li>
+        <li>Información Directa</li>
+      </ul>
+    </div>
+
+    <div class="card bg-white rounded-2xl shadow-xl p-6">
+      <h2 class="text-2xl font-bold text-green-700 mb-3">Global</h2>
+      <ul class="space-y-2">
+        <li>Navbar con logo y selector de idioma</li>
+        <li>Footer con redes sociales</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="text-center text-sm text-gray-500 py-6">
+    © 2025 HugoFruit S.A.S. | Todos los derechos reservados.
+  </footer>
+</body>
+</html>
